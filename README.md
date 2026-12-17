@@ -8,20 +8,17 @@
 
 <br/>
 
-### A passionate developer from India interested in AI, Systems Design, MERN, and Cybersecurity.
+### Developer from India interested in AI, Systems Design, MERN, and Cybersecurity.
 ### I like building cool stuff, trying out new tech, and learning how things work along the way.
 
 </div>
 
 <br/>
 
-## 👨‍💻 About Me
+## About Me
 
-- 🎓 &nbsp;**Education:** 2nd year B.Tech in Computer Science at SRM KTR
-- 🔭 &nbsp;**Currently:** Building cool stuff with AI and the MERN Stack
-- 🌱 &nbsp;**Learning:** Deepening my knowledge in Cybersecurity, Algorithms, and Systems Design
-- 🌍 &nbsp;**Location:** Chennai, India
-- 💬 &nbsp;**Ask me about:** Python, Algorithms, Machine Learning, or Node.js
+- &nbsp;**Education:** 2nd year B.Tech in Computer Science at SRM KTR
+- &nbsp;**Location:** Chennai, India
 
 <br/>
 
