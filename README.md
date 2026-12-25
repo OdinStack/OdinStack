@@ -9,7 +9,7 @@
 <br/>
 
 ### Developer from India interested in AI, Systems Design, MERN, and Cybersecurity.
-### I like building cool stuff, trying out new tech, and learning how things work along the way.
+### I like building cool stuff, trying out new tech, and learning how things work along the way (hopefully).
 
 </div>
 
