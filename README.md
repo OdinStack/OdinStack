@@ -19,6 +19,7 @@
 
 - &nbsp;**Education:** 2nd year B.Tech in Computer Science at SRM KTR
 - &nbsp;**Location:** Chennai, India
+- &nbsp;**Currently Learning:** Cloud and DevOps
 
 <br/>
 
